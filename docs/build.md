@@ -14,6 +14,19 @@ The platform release pulls Arduino-ESP32 3.3.11, ESP-IDF libs 5.5.5,
 xtensa-esp-elf GCC 14.2.0, and esptool 5.3.0. PlatformIO 6.1.19 is the oldest
 Core that platform accepts.
 
+## What the computer needs first
+
+On a Mac with Xcode and Homebrew:
+
+```sh
+brew install python@3.11   # the firmware build; without it build.sh stops at once
+brew install rustup        # only for sync_test.sh and the Mac programs
+/opt/homebrew/opt/rustup/bin/rustup default stable
+```
+
+The host tests and the simulator need only the system's C++ compiler and
+`python3`.
+
 ## Build
 
 ```sh
