@@ -20,7 +20,7 @@
 0:WAIT:^ui: alert open title="Forget This Mac"
 0:WAIT:^ui: shown
 0:SHOT:sync-forget-question.png
-700:TAP:105,505
+700:TAP:368,510
 0:WAIT:^ui: sync app mac forgotten
 700:HOME
 0:WAIT:^ui: shown screen=launcher
@@ -35,7 +35,7 @@
 0:WAIT:^ui: shown
 700:HOME
 0:WAIT:^ui: shown screen=launcher
-200:TAP:352,402
+200:TAP:207,598
 0:WAIT:^ui: sync app open
 0:WAIT:^ui: shown screen=sync:
 0:SHOT:turned-sync-idle.png

@@ -23,7 +23,7 @@
 0:WAIT:^ui: sync app outcome=wifi_off 
 0:WAIT:^ui: shown screen=sync:
 0:SHOT:sync-wifi-off.png
-700:TAP:91,676
+700:TAP:91,770
 0:WAIT:^ui: sync app wifi
 0:WAIT:^ui: shown screen=prefs:wifi
 0:SHOT:sync-to-wifi.png
