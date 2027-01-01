@@ -227,6 +227,9 @@ commit in `third_party/freeink-sdk/` (see its `VENDORED.md`).
   tap icons by name (`kAppX(AppId::Memos)`, `kTurnedAppX` turned), so only
   lists of names and counts change; scenarios tap by coordinates, and a
   `TAP` followed by `WAIT:^ui: press app=<Name>` shows which app it meant.
+  The Sync app's scenarios (`ui-sync-app-*.txt`) are run by
+  `./scripts/sync_test.sh`, not `sim_test.sh`, so run that too after
+  moving launcher cells, dialogs or the action bar.
   A new screen goes in every `switch (screen_)` that lists screens
   (`describe()`, `pageCount()`, `actionBarShown()`, the title, menus, taps,
   drawing, restore), `kResumeScreens` in `resume.h`, and the sleep
