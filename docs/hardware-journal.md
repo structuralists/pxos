@@ -188,3 +188,18 @@ simulator scenarios differ, so this tried the route and not new code.
   memo and task counts and any core dump line, so those were not checked.
 
 Not done: a look at the screen, any touch or button, and the card.
+
+### The same day: b289 restored, then b292 again
+
+The service now returns the whole boot log, so the lines missed above were
+seen. It wrote its recovery image (b289 `52bab63`), then b292 `2c010da`.
+Both came up.
+
+- Both boots loaded 13 memos and 3 tasks, with `damaged=0` and `torn=0` in
+  every store, and the card's copies matched (`written=0 failed=0`).
+- Both said `ui: power reset=usb`, with no core dump line.
+- The b292 write took about 47 s from the start to the end of the log read.
+- The service writes app0 and otadata only, so under b292 the Drive image
+  is still b289's: `ui: drive image found=1 format=1 build="b289 52bab63"
+  match=0`. Drive asks for the same record format, not the same build
+  ([drive.md](drive.md)), so it should still start; not tried.
