@@ -170,3 +170,21 @@ device ran b289 `52bab63`.
 
 Not done: a different image, a write that fails partway, and the strap
 button.
+
+## 2027-01-02 — b292 flashed from the agents' workstation
+
+The same service on the Mac, called from another computer, wrote app0 and
+otadata once. The device ran b289 before. The image was b292 `2c010da`,
+built on that computer. Its firmware source is b289's: only docs and
+simulator scenarios differ, so this tried the route and not new code.
+
+- Writing 2435824 bytes took 27.0 s (722 kbit/s), and both hash checks
+  passed. The service caught the boot line: `controller=6`,
+  `settings=loaded`, `build="b292 2c010da"`.
+- A 35 s read straight after showed `ui: alive` at 10, 20 and 30 s with
+  no restart between, and the first screen at 2525 ms with a fast refresh.
+- That read began with `ui: log dropped bytes=1614 lines=18`. The lines
+  between the boot line and it were lost, with them the reset reason, the
+  memo and task counts and any core dump line, so those were not checked.
+
+Not done: a look at the screen, any touch or button, and the card.
